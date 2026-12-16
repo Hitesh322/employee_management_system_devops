@@ -1,0 +1,24 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+application/venv/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Local SQLite database
+application/instance/*.db
+
+# Nested Git repository
+application/.git/
+
+# IDE files
+.vscode/
+.idea/
+
+application/app.py.backup

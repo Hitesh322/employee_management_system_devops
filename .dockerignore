@@ -1,0 +1,5 @@
+application/venv/
+application/.git/
+application/__pycache__/
+application/*.pyc
+application/app.py.backup
